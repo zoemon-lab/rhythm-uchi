@@ -1,0 +1,27 @@
+{
+  "name": "リズムウチ｜リズム打ちの練習",
+  "short_name": "リズムウチ",
+  "description": "四分・八分・十六分・付点・休符・タイなしのリズム譜を画面にえがき、1小節のカウントのあとにタップ（画面・スペースキー・どのキーでも）。1音ずつ ぴったり／早い／おそい／ぬけ を色で表示し、正確さ％と全体のくせ（早め・おそめ）を出します。初級",
+  "id": "/rhythm-uchi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c3aed",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
